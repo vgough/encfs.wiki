@@ -1,5 +1,4 @@
-Welcome to the encfs wiki!
+Welcome to the EncFS wiki!
 
-# Compiling
-
-* Ubuntu 14.04
+Quick Links:
+* **[Installing EncFS](../Installing-Encfs)**
