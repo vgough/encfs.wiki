@@ -1,4 +1,4 @@
 Welcome to the EncFS wiki!
 
 Quick Links:
-* **[Installing EncFS](../Installing-Encfs)**
+* **[Installing EncFS](Installing-Encfs)**
