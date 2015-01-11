@@ -1,4 +1,4 @@
-This document supplements the generic build instructions in the [INSTALL.md](https://github.com/vgough/encfs/blob/master/INSTALL.md) file that is bundled with the source code. It adds specific instructions for compiling EncFS on several Linux distributions and Mac OS X.
+This document supplements the generic build instructions in the [INSTALL.md](https://github.com/vgough/encfs/blob/master/INSTALL) file that is bundled with the source code. It adds specific instructions for compiling EncFS on several Linux distributions and Mac OS X.
 
 ### Debian and Ubuntu
 
