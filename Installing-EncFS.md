@@ -5,7 +5,7 @@ This document supplements the generic build instructions in the [INSTALL.md](htt
 Install the build tools and dependencies:
 
     apt-get install build-essential cmake make
-    apt-get install libfuse-dev libssl-dev librlog-dev libboost-serialization-dev
+    apt-get install libfuse-dev libssl-dev librlog-dev libboost-serialization-dev gettext
 
 Compile, test and install (see also the instructions in INSTALL.md):
 
