@@ -5,13 +5,7 @@ This document supplements the generic build instructions in the [INSTALL.md](htt
 Install the build tools and dependencies:
 
     apt-get install build-essential cmake make
-    apt-get install libfuse-dev libssl-dev librlog-dev libboost-serialization-dev gettext
+    apt-get install libfuse-dev libssl-dev librlog-dev libboost-serialization-dev gettext attr
 
-Compile, test and install (see also the instructions in INSTALL.md):
-
-    mkdir build
-    cd build
-    cmake ..
-    make
-    sudo make install
-
+Compile, test and install following instructions in the INSTALL.md file from the version you use.
+For example, for 1.9.2 : https://github.com/vgough/encfs/blob/v1.9.2/INSTALL.md
