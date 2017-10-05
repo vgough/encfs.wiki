@@ -1,4 +1,4 @@
-This document supplements the generic build instructions in the `INSTALL.md` file that is bundled with the source code. It adds specific instructions for compiling EncFS on several Linux distributions and Mac OS X (IN PROGRESS).
+This document supplements the generic build instructions in the `INSTALL.md` file that is bundled with the source code. It adds specific instructions for compiling EncFS depending on your environment.
 
 ### Debian and Ubuntu
 
@@ -9,3 +9,11 @@ Install the build tools and dependencies:
 
 Compile, test and install following instructions in the `INSTALL.md` file from the version you use.
 For example, for 1.9.2 : https://github.com/vgough/encfs/blob/v1.9.2/INSTALL.md
+
+### Mac OS X
+
+_In progress_
+
+### FreeBSD
+
+_In progress_
