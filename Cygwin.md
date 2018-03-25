@@ -1,0 +1,32 @@
+# Cygwin
+
+EncFS can be compiled and used on Cygwin.
+
+Here are the required steps.
+
+1. Install [Cygwin](https://cygwin.com) with the following packages :
+* cmake
+* make
+* gcc-g++
+* gettext-devel
+* openssl-devel
+* procps-ng
+
+
+2. Install [WinFsp](https://github.com/billziss-gh/winfsp), latest stable is preferred.
+
+3. Using Cygwin terminal, install WinFsp FUSE into Cygwin :
+
+`cd /cygdrive/c/Program*/WinFsp/opt/cygfuse`
+
+`sh install.sh`
+
+4. In `/usr/include/fuse/winfsp_fuse.h` :
+
+Modify : `void *cygwin_create_path`
+
+To : `char *cygwin_create_path`
+
+5. Get [last EncFS version](https://github.com/vgough/encfs/releases).
+
+6. Using Cygwin terminal, [build as usual](https://github.com/vgough/encfs/blob/master/INSTALL.md).
