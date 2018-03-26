@@ -23,9 +23,9 @@ Here are the required steps.
 
 4. In `/usr/include/fuse/winfsp_fuse.h` :
 
-Modify : `void *cygwin_create_path`
+Modify : `return cygwin_create_path(`
 
-To : `char *cygwin_create_path`
+To : `return (char *)cygwin_create_path(`
 
 _(see https://github.com/billziss-gh/winfsp/pull/154)_
 
