@@ -29,6 +29,6 @@ To : `return (char *)cygwin_create_path(`
 
 _(see https://github.com/billziss-gh/winfsp/pull/154)_
 
-5. Get [last EncFS version](https://github.com/vgough/encfs/releases).
+5. Get [last EncFS version](https://github.com/vgough/encfs/releases) (at least 1.9.5).
 
 6. Using Cygwin terminal, [build as usual](https://github.com/vgough/encfs/blob/master/INSTALL.md).
