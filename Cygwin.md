@@ -1,5 +1,7 @@
 # Cygwin
 
+## Installation
+
 EncFS can be compiled and used on Cygwin.
 
 Here are the required steps.
@@ -32,3 +34,14 @@ _(see https://github.com/billziss-gh/winfsp/pull/154)_
 5. Get [last EncFS version](https://github.com/vgough/encfs/releases) (at least 1.9.5).
 
 6. Using Cygwin terminal, [build as usual](https://github.com/vgough/encfs/blob/master/INSTALL.md).
+
+## Usage
+
+Use as usual.
+
+If you care about symlinks, you may consider :
+- value of `winsymlinks` in [`CYGWIN` environment variable](https://cygwin.com/cygwin-ug-net/using-cygwinenv.html) ;
+- usage (or not) of the limited `-o rellinks` option (see more in https://github.com/billziss-gh/winfsp/issues/153).
+
+For performance matters, you may consider :
+- the `exec` / `notexec` [Cygwin mount option](https://cygwin.com/cygwin-ug-net/using.html#mount-table).
