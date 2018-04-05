@@ -45,3 +45,6 @@ If you care about symlinks, you may consider :
 
 For performance matters, you may consider :
 - the `exec` / `notexec` [Cygwin mount option](https://cygwin.com/cygwin-ug-net/using.html#mount-table).
+
+For performance and ACLs matters, you may also consider :
+- the `noacl` [Cygwin mount option](https://cygwin.com/cygwin-ug-net/using.html#mount-table).
