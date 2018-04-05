@@ -41,7 +41,7 @@ Use as usual.
 
 If you care about symlinks, you may consider :
 - value of `winsymlinks` in [`CYGWIN` environment variable](https://cygwin.com/cygwin-ug-net/using-cygwinenv.html) ;
-- usage (or not) of the limited `-o rellinks` option (see more in https://github.com/billziss-gh/winfsp/issues/153).
+- usage (or not) of the limited `-o rellinks` option (see more in [billziss-gh/winfsp#153](https://github.com/billziss-gh/winfsp/issues/153)).
 
 For performance matters, you may consider :
 - the `exec` / `notexec` [Cygwin mount option](https://cygwin.com/cygwin-ug-net/using.html#mount-table).
