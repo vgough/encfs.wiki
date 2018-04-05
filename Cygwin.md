@@ -13,6 +13,7 @@ Here are the required steps.
 * gettext-devel
 * openssl-devel
 * procps-ng
+* perl-test-harness
 
 
 2. Install [WinFsp](https://github.com/billziss-gh/winfsp), latest stable is preferred.
