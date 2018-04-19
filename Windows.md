@@ -17,7 +17,7 @@ EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
 
 ## "Native" with Cygwin
 
-### Installation
+### Installation from sources
 
 EncFS can be compiled and used on Cygwin.
 
@@ -51,7 +51,7 @@ _(see https://github.com/billziss-gh/winfsp/pull/154)_
 
 5. Get [last EncFS version](https://github.com/vgough/encfs/releases) (at least 1.9.5).
 
-6. Using Cygwin terminal, [build as usual](https://github.com/vgough/encfs/blob/master/INSTALL.md).
+6. Using Cygwin terminal, [build and install as usual](https://github.com/vgough/encfs/blob/master/INSTALL.md).
 
 ### Usage
 
