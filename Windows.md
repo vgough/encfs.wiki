@@ -4,7 +4,7 @@
 
 [EncFSMP](https://encfsmp.sourceforge.io) ([GitHub](https://github.com/rhiestan/EncFSMP))
 
-"Native" with Cygwin (detailed below)
+EncFS with Cygwin (detailed below)
 
 ## Comparison
 
@@ -12,10 +12,10 @@ Solution | FUSE replacement | GUI
 -|-|-
 Encfs4win | [Dokany](https://github.com/dokan-dev/dokany/) | Yes
 EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
-"Native" with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
+EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 
 
-## "Native" with Cygwin
+## EncFS with Cygwin
 
 ### Installation
 
