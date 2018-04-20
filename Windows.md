@@ -12,7 +12,7 @@ Solution | FUSE replacement | GUI
 -|-|-
 Encfs4win | [Dokany](https://github.com/dokan-dev/dokany/) | Yes
 EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
-EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
+Mainline EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 
 
 ## EncFS with Cygwin
