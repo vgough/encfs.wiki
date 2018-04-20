@@ -4,7 +4,7 @@
 
 [EncFSMP](https://encfsmp.sourceforge.io) ([GitHub](https://github.com/rhiestan/EncFSMP))
 
-EncFS with Cygwin (detailed below)
+Mainline EncFS with Cygwin (detailed below)
 
 ## Comparison
 
