@@ -15,7 +15,7 @@ EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
 Mainline EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 
 
-## EncFS with Cygwin
+## Mainline EncFS with Cygwin
 
 ### Installation
 
@@ -37,7 +37,7 @@ Here are the required steps.
 * perl-test-harness
 
 
-2. Install [WinFsp](https://github.com/billziss-gh/winfsp), latest stable is preferred.
+2. Install [WinFsp](http://www.secfs.net/winfsp/), latest stable is preferred.
 
 3. Using Cygwin terminal, install WinFsp FUSE into Cygwin :
 
