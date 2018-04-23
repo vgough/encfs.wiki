@@ -10,7 +10,7 @@ Mainline EncFS with Cygwin (detailed below)
 
 Solution | FUSE replacement | GUI
 -|-|-
-Encfs4win | [Dokany](https://dokan-dev.github.io) ([GitHub](https://github.com/dokan-dev/dokany/) | Yes
+Encfs4win | [Dokany](https://dokan-dev.github.io) ([GitHub](https://github.com/dokan-dev/dokany/)) | Yes
 EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
 Mainline EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 
