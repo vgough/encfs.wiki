@@ -62,7 +62,7 @@ _(see https://github.com/billziss-gh/winfsp/pull/154)_
 [Use as usual](https://github.com/vgough/encfs/blob/master/encfs/encfs.pod), from a Cygwin or Windows terminal.
 
 You should provide EncFS with a drive-like mountpoint, such as `X:` (or `/cygdrive/x`).
-Example : `encfs /cygdrive/c/enc /cygdrive/x`
+Example : `encfs /cygdrive/c/enc /cygdrive/x`  
 Example : `encfs C:\enc X:`
 
 You may also consider [SiriKali](https://mhogomchungu.github.io/sirikali/) GUI ([GitHub](https://github.com/mhogomchungu/sirikali)).
