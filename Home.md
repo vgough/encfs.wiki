@@ -1,7 +1,7 @@
 Welcome to the EncFS wiki !
 
 Quick Links:
-* **[Installing EncFS](Installing-Encfs)**
+* **[Linux](Linux)**
 * **[FreeBSD](FreeBSD)**
 * **[Mac OS X](Mac-OS-X)**
 * **[Windows](Windows)**
