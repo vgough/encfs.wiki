@@ -1,6 +1,6 @@
-Welcome to the EncFS wiki !
+### Welcome to the EncFS wiki !
 
-Quick Links:
+Installation instructions :
 * **[Linux](Linux)**
 * **[FreeBSD](FreeBSD)**
 * **[Mac OS X](Mac-OS-X)**
