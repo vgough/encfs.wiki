@@ -19,4 +19,4 @@ For example, for 1.9.5 : https://github.com/vgough/encfs/blob/v1.9.5/INSTALL.md
 ### Warnings
 
 There may be some issues in reverse mode, when backing files are modified.  
-See this comment : https://github.com/vgough/encfs/issues/315#issuecomment-288197962
+See this : https://github.com/vgough/encfs/issues/315#issuecomment-288197962
