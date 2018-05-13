@@ -2,8 +2,7 @@
 
 ### Installation
 
-1. Install the build tools and dependencies :
-
+1. Install the build tools and dependencies :  
 `apt-get install build-essential cmake make libfuse-dev libssl-dev gettext attr`
 
 2. Compile, test and install following the `INSTALL.md` file from the version you use.  
