@@ -1,18 +1,18 @@
 ## Existing solutions
 
+Mainline EncFS with Cygwin (detailed below)
+
 [Encfs4win](https://encfs.win) ([GitHub](https://github.com/jetwhiz/encfs4win))
 
 [EncFSMP](https://encfsmp.sourceforge.io) ([GitHub](https://github.com/rhiestan/EncFSMP))
-
-Mainline EncFS with Cygwin (detailed below)
 
 ## Comparison
 
 Solution | FUSE replacement | GUI
 -|-|-
+Mainline EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 Encfs4win | [Dokany](https://dokan-dev.github.io) ([GitHub](https://github.com/dokan-dev/dokany/)) | Yes
 EncFSMP | [Pismo File Mount](http://pismotec.com/pfm/) | Yes
-Mainline EncFS with Cygwin | [WinFsp](http://www.secfs.net/winfsp/) ([GitHub](https://github.com/billziss-gh/winfsp)) | Yes, using [SiriKali](https://mhogomchungu.github.io/sirikali/) ([GitHub](https://github.com/mhogomchungu/sirikali))
 
 
 ## Mainline EncFS with Cygwin
