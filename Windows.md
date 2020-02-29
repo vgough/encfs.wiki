@@ -34,7 +34,7 @@ You'll also find a Chinese guide written by @youngh070 [here](https://github.com
 * make
 * gcc-g++
 * gettext-devel
-* openssl-devel
+* libssl-devel
 * procps-ng
 * perl-test-harness
 
