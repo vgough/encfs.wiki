@@ -2,7 +2,7 @@
 
 1. Install the run tools, build tools and dependencies :  
 [FUSE for macOS](https://osxfuse.github.io) ([GitHub](https://github.com/osxfuse/osxfuse)), last version preferred.  
-Brew](https://brew.sh), or [MacPorts](https://www.macports.org) ([GitHub](https://github.com/macports/macports-base)), last version preferred.  
+[Brew](https://brew.sh), or [MacPorts](https://www.macports.org) ([GitHub](https://github.com/macports/macports-base)), last version preferred.  
 Brew or MacPorts CMake package.  
 Brew or MacPorts OpenSSL package.  
 
